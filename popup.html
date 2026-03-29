@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saved Highlights</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Saved Highlights</h1>
+        <p>Stored locally in your browser</p>
+      </div>
+    </header>
+
+    <section class="api-card">
+      <label for="apiKey">OpenAI API Key (optional)</label>
+      <div class="row">
+        <input id="apiKey" type="password" placeholder="sk-..." />
+        <button id="saveKeyBtn">Save</button>
+      </div>
+      <small>Needed only if you use the Summarize button.</small>
+    </section>
+
+    <section class="content">
+      <div id="emptyState" class="empty">
+        No highlights saved yet.
+      </div>
+
+      <div id="list" class="list"></div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
